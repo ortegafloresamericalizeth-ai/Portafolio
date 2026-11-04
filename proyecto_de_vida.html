@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyecto de vida · Línea de tiempo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f3fc;--card:#ffffff;--ink:#3b3552;--muted:#756e8c;--line:#e6dcf3;--accent:#6d5bb5;--c0:#d9cdf5;--c1:#f7b6c8;--c2:#fbd9a0;--c3:#a9d4f5;--c4:#b8e6cf;--chip:#f1eafa}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#231f33;--card:#2d2842;--ink:#efeaf8;--muted:#b3abc9;--line:#433b5e;--accent:#c4b5f5;--c0:#6a5a9c;--c1:#e48fa8;--c2:#e4b86d;--c3:#7fb4e0;--c4:#6fc29b;--chip:#382f52}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Lexend",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:300;line-height:1.65;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+main{max-width:48rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;color:var(--accent);font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.15;margin:0 0 .75rem}
+.meta{color:var(--muted);font-size:.95rem;margin:0 0 1.5rem}
+.meta b{font-weight:600;color:var(--ink)}
+.intro{max-width:38rem;margin:0 0 2rem}
+.valores{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2.5rem;padding:0;list-style:none}
+.valores li{background:var(--chip);border-radius:999px;padding:.35rem 1rem;font-size:.95rem}
+.valores li:nth-child(1){background:var(--c1)}.valores li:nth-child(2){background:var(--c2)}.valores li:nth-child(3){background:var(--c3)}.valores li:nth-child(4){background:var(--c4)}.valores li:nth-child(5){background:var(--c0)}.valores li:nth-child(6){background:var(--c1)}
+.valores li{color:#3b3552}
+h2{font-weight:600;font-size:1.25rem;margin:0 0 .75rem}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;position:relative;margin:0 0 1.5rem;padding:0;list-style:none}
+.tl::before{content:"";position:absolute;left:12%;right:12%;top:1.1rem;height:4px;background:var(--line);border-radius:2px}
+.tl li{position:relative;text-align:center}
+.tl button{all:unset;cursor:pointer;display:block;width:100%;text-align:center;font-family:inherit;font-size:.95rem;color:var(--ink)}
+.tl .dot{display:block;width:2.2rem;height:2.2rem;border-radius:50%;margin:0 auto .4rem;border:4px solid var(--bg);background:var(--c0);position:relative}
+.tl li:nth-child(2) .dot{background:var(--c1)}.tl li:nth-child(3) .dot{background:var(--c2)}.tl li:nth-child(4) .dot{background:var(--c3)}
+.tl button[aria-selected="true"] .dot{outline:3px solid var(--accent);outline-offset:2px}
+.tl button[aria-selected="true"] .lbl{font-weight:600;color:var(--accent)}
+.tl button:focus-visible .dot{outline:3px solid var(--accent);outline-offset:2px}
+.panel{background:var(--card);border-radius:14px;border-top:8px solid var(--c0);padding:1.5rem;box-shadow:0 2px 14px rgba(160,140,200,.15)}
+.panel h3{margin:0 0 .25rem;font-weight:600;font-size:1.2rem}
+.smart{margin:0 0 1rem;max-width:38rem}
+dl{margin:0;display:grid;gap:.9rem}
+dt{font-weight:600;font-size:.9rem;color:var(--accent)}
+dd{margin:.1rem 0 0;max-width:38rem}
+.cierre{margin-top:2.5rem;background:var(--card);border-radius:14px;border-top:8px solid var(--c3);padding:1.5rem}
+.q{color:var(--accent);font-weight:400;margin:0 0 .75rem}
+.ref{max-width:38rem;margin:0}
+@media (max-width:34rem){.tl{grid-template-columns:1fr;gap:.25rem}.tl::before{display:none}.tl li{text-align:left}.tl button{display:flex;align-items:center;gap:.75rem;text-align:left}.tl .dot{margin:0}}
+</style>
+</head>
+<body>
+<main>
+<h1>Proyecto de vida: mi línea de tiempo</h1>
+<p class="meta"><b>Contexto:</b> Tutoría, 5.º semestre de Ingeniería Informática · <b>Evidencia:</b> línea de tiempo interactiva</p>
+<p class="intro">Quiero ser ingeniera, tener un trabajo y una economía estables, formar una familia estable y tener casa y carro propios. Esta línea de tiempo muestra los pasos para lograrlo. Selecciona una etapa para ver sus detalles.</p>
+<h2>Mis valores</h2>
+<ul class="valores"><li>Honestidad</li><li>Respeto</li><li>Amabilidad</li><li>Empatía</li><li>Responsabilidad</li><li>Solidaridad</li></ul>
+
+<h2>Mi camino</h2>
+<ul class="tl" role="tablist" aria-label="Etapas de mi proyecto de vida"></ul>
+<div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+
+<section class="cierre">
+<h2>Reflexión</h2>
+<p class="q">¿Cómo se conectan mis valores con mis metas?</p>
+<p class="ref">Mis metas nacen de mis valores. La honestidad me lleva a construir mi carrera con esfuerzo propio y evidencias reales, sin atajos. El respeto y la amabilidad me ayudan a trabajar en equipo y a ganarme la confianza de mis compañeros y de mis futuros jefes. La empatía y la solidaridad me permiten entender y apoyar a las personas que usarán el software que desarrollo y a mi familia, que es una de mis prioridades. La responsabilidad me impulsa a cumplir cada paso de mi plan. Quiero ser ingeniera, tener un trabajo y una economía estables para vivir tranquila y apoyar a mi familia, con casa y carro propios. Cada paso, desde terminar mis materias hasta conseguir mi primer empleo, es una forma de vivir según mis valores.</p>
+</section>
+</main>
+<script>
+const etapas=[
+{n:"Hoy",t:"Punto de partida",s:"Estoy en 5.º semestre de Ingeniería Informática y construyo mi portafolio con mi CV y mis proyectos.",r:"Mis clases, mis tutorías, mis proyectos de software y mi equipo de cómputo.",o:"El tiempo de traslado diario y combinar estudio, proyectos y descanso.",a:"Mi familia, mis docentes, mi tutor o tutora y mis compañeros.",i:"Portafolio publicado y materias al corriente."},
+{n:"1 año",t:"Avanzar en la carrera",s:"En un año habré aprobado mis materias de los siguientes dos semestres sin reprobar, tendré mi CV y mi portafolio publicados y habré terminado al menos dos proyectos de software.",r:"Horario de estudio semanal, asesorías, guías de clase y repositorio para mis proyectos.",o:"Carga de trabajo en época de exámenes, estrés y falta de tiempo.",a:"Mi familia, mis docentes y mis compañeros de equipo.",i:"Materias aprobadas por semestre, proyectos terminados y avances registrados en mi portafolio."},
+{n:"3 años",t:"Terminar y comenzar a ejercer",s:"En tres años habré concluido mi carrera, estaré titulada y trabajando como ingeniera en un puesto formal del área de informática.",r:"Mi CV, mis proyectos, prácticas profesionales y mi red de contactos.",o:"Competencia por las vacantes y poca experiencia al inicio.",a:"Mis docentes, la vinculación con empresas y mi familia.",i:"Carrera concluida, número de postulaciones y entrevistas, y primer contrato formal."},
+{n:"5 años",t:"Estabilidad y patrimonio",s:"En cinco años tendré un trabajo estable como ingeniera, ingresos que cubran mis gastos, un ahorro mensual constante y avances reales hacia mi casa y mi carro propios, con una familia estable.",r:"Mi sueldo, un presupuesto mensual y cursos para seguir creciendo.",o:"Cambios en la economía y gastos imprevistos.",a:"Mi familia y mi experiencia profesional.",i:"Ahorro mensual, permanencia en el empleo y avance del fondo para casa y carro."}
+];
+const tl=document.querySelector(".tl"),panel=document.getElementById("panel");
+const cols=["--c0","--c1","--c2","--c3"];
+etapas.forEach((e,i)=>{const li=document.createElement("li");li.innerHTML='<button role="tab" aria-selected="false" data-i="'+i+'"><span class="dot"></span><span class="lbl">'+e.n+'</span></button>';tl.appendChild(li)});
+function show(i){const e=etapas[i];
+tl.querySelectorAll("button").forEach((b,k)=>b.setAttribute("aria-selected",k===i?"true":"false"));
+panel.style.borderTopColor="var("+cols[i]+")";
+panel.innerHTML="<h3>"+e.n+": "+e.t+"</h3><p class=\"smart\">"+e.s+"</p><dl><div><dt>Recursos</dt><dd>"+e.r+"</dd></div><div><dt>Obstáculos</dt><dd>"+e.o+"</dd></div><div><dt>Apoyos</dt><dd>"+e.a+"</dd></div><div><dt>Indicadores para revisar mi avance</dt><dd>"+e.i+"</dd></div></dl>"}
+tl.addEventListener("click",ev=>{const b=ev.target.closest("button");if(b)show(+b.dataset.i)});
+show(1);
+</script>
+</body>
+</html>

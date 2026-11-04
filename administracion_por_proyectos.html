@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Administración por proyectos · IA de mantenimiento preventivo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f3fc;--card:#ffffff;--ink:#3b3552;--muted:#756e8c;--accent:#6d5bb5;--line:#e6dcf3;--c0:#d9cdf5;--c1:#f7b6c8;--c2:#fbd9a0;--c3:#a9d4f5;--c4:#b8e6cf;--bar:#3b3552;--head:#f1eafa}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#231f33;--card:#2d2842;--ink:#efeaf8;--muted:#b3abc9;--accent:#c4b5f5;--line:#433b5e;--c0:#6a5a9c;--c1:#e48fa8;--c2:#e4b86d;--c3:#7fb4e0;--c4:#6fc29b;--bar:#1f1b2e;--head:#382f52}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Lexend",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:300;line-height:1.6;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+main{max-width:56rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;color:var(--accent);font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.15;margin:0 0 .75rem}
+.meta{color:var(--muted);font-size:.95rem;margin:0 0 2rem}
+.meta b{font-weight:600;color:var(--ink)}
+section{background:var(--card);border-radius:14px;border-top:8px solid var(--c1);padding:1.4rem 1.5rem;margin:0 0 1.5rem;box-shadow:0 2px 14px rgba(160,140,200,.15)}
+section:nth-of-type(2){border-top-color:var(--c2)}section:nth-of-type(3){border-top-color:var(--c4)}section:nth-of-type(4){border-top-color:var(--c3)}section:nth-of-type(5){border-top-color:var(--c0)}
+h2{font-weight:600;font-size:1.2rem;margin:0 0 .6rem}
+p,li{max-width:40rem}
+p{margin:0 0 .75rem}
+ul{margin:0;padding-left:1.25rem}
+li{margin-bottom:.35rem}
+.scroll{overflow-x:auto}
+.gantt{display:grid;grid-template-columns:13rem repeat(7,minmax(4.5rem,1fr));min-width:44rem;font-size:.88rem;align-items:center}
+.gantt>div{padding:.4rem .35rem}
+.gh{background:var(--head);font-weight:600;text-align:center}
+.gh.first{text-align:left}
+.tk{border-bottom:1px solid var(--line)}
+.bar{height:1.4rem;border-radius:999px;margin:.4rem 0;border-bottom:none!important;padding:0!important}
+.hito{font-size:.8rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:36rem}
+th{background:var(--head);text-align:left;font-weight:600;padding:.5rem .6rem}
+td{padding:.5rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.p{display:inline-block;border-radius:999px;padding:.05rem .7rem;font-size:.82rem;color:#3b3552}
+.alta{background:var(--c1)}.media{background:var(--c2)}.baja{background:var(--c4)}
+.q{color:var(--accent);font-weight:400}
+</style>
+</head>
+<body>
+<main>
+<h1>Modelo de IA de mantenimiento preventivo para plantas del sector transporte</h1>
+<p class="meta"><b>Actividad:</b> Administración por proyectos · <b>Contexto:</b> Tutoría, 5.º semestre de Ingeniería Informática · <b>Periodo:</b> 8 de junio al 26 de julio de 2026 · <b>Evidencia:</b> cronograma Gantt y matriz de riesgos</p>
+
+<section>
+<h2>Alcance y entregables</h2>
+<p>Desarrollar un modelo de inteligencia artificial que ayude a anticipar fallas y programar el mantenimiento preventivo en plantas del sector transporte, para reducir paros no planeados.</p>
+<ul>
+<li>Documento con el planteamiento del problema y el alcance.</li>
+<li>Conjunto de datos preparado y documentado.</li>
+<li>Modelo en Python entrenado y evaluado.</li>
+<li>Reporte de resultados y presentación final.</li>
+</ul>
+</section>
+
+<section>
+<h2>Participantes y responsabilidades</h2>
+<ul>
+<li><b>América Lizeth Ortega Flores</b> (estudiante, Tecnológico de Estudios Superiores de San Felipe del Progreso): programación en Python, preparación de datos, pruebas y documentación.</li>
+<li><b>Angie Marriaga Barroso</b> (investigadora): asesoría del proyecto y revisión de los avances.</li>
+<li><b>Corporación Universitaria Politécnico Costa Atlántica</b> y <b>Tecnológico de Estudios Superiores de San Felipe del Progreso</b>: instituciones que participan en el proyecto.</li>
+</ul>
+</section>
+
+<section>
+<h2>Cronograma (Gantt)</h2>
+<div class="scroll">
+<div class="gantt" role="table" aria-label="Cronograma por semanas">
+<div class="gh first">Actividad</div><div class="gh">8–14 jun</div><div class="gh">15–21 jun</div><div class="gh">22–28 jun</div><div class="gh">29 jun–5 jul</div><div class="gh">6–12 jul</div><div class="gh">13–19 jul</div><div class="gh">20–26 jul</div>
+
+<div class="tk">1. Definir problema y alcance</div><div class="bar" style="grid-column:2/3;background:var(--c1)"></div><div style="grid-column:3/9" class="tk"></div>
+<div class="tk">2. Reunir los datos <span class="hito">(después de 1)</span></div><div style="grid-column:2/3" class="tk"></div><div class="bar" style="grid-column:3/4;background:var(--c2)"></div><div style="grid-column:4/9" class="tk"></div>
+<div class="tk">3. Limpiar y explorar datos <span class="hito">(después de 2)</span></div><div style="grid-column:2/4" class="tk"></div><div class="bar" style="grid-column:4/5;background:var(--c4)"></div><div style="grid-column:5/9" class="tk"></div>
+<div class="tk">4. Entrenar el modelo base <span class="hito">(después de 3)</span></div><div style="grid-column:2/5" class="tk"></div><div class="bar" style="grid-column:5/6;background:var(--c3)"></div><div style="grid-column:6/9" class="tk"></div>
+<div class="tk">5. Evaluar y ajustar <span class="hito">(después de 4)</span></div><div style="grid-column:2/6" class="tk"></div><div class="bar" style="grid-column:6/7;background:var(--c0)"></div><div style="grid-column:7/9" class="tk"></div>
+<div class="tk">6. Prototipo para mostrar resultados <span class="hito">(después de 5)</span></div><div style="grid-column:2/7" class="tk"></div><div class="bar" style="grid-column:7/8;background:var(--c1)"></div><div style="grid-column:8/9" class="tk"></div>
+<div class="tk">7. Documentar y presentar <span class="hito">(después de 6)</span></div><div style="grid-column:2/8" class="tk"></div><div class="bar" style="grid-column:8/9;background:var(--c2)"></div>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Hitos</h2>
+<ul>
+<li><b>14 de junio:</b> problema y alcance definidos.</li>
+<li><b>28 de junio:</b> datos limpios y listos para entrenar.</li>
+<li><b>12 de julio:</b> modelo evaluado y ajustado.</li>
+<li><b>26 de julio:</b> reporte y presentación final entregados.</li>
+</ul>
+</section>
+
+<section>
+<h2>Matriz de riesgos</h2>
+<div class="scroll">
+<table>
+<thead><tr><th>Riesgo</th><th>Probabilidad</th><th>Impacto</th><th>Medida de atención</th></tr></thead>
+<tbody>
+<tr><td>Datos insuficientes o de mala calidad</td><td><span class="p media">Media</span></td><td><span class="p alta">Alto</span></td><td>Buscar otras fuentes de datos y validar con la investigadora; reducir el alcance si hace falta.</td></tr>
+<tr><td>El modelo no logra buen desempeño</td><td><span class="p media">Media</span></td><td><span class="p alta">Alto</span></td><td>Probar otros algoritmos y ajustar variables antes de la evaluación final.</td></tr>
+<tr><td>Retrasos por coordinar a dos instituciones</td><td><span class="p media">Media</span></td><td><span class="p media">Medio</span></td><td>Reuniones semanales breves y minutas con acuerdos por escrito.</td></tr>
+<tr><td>Poco conocimiento del área de transporte</td><td><span class="p alta">Alta</span></td><td><span class="p media">Medio</span></td><td>Consultar a la investigadora y revisar literatura antes de definir las variables.</td></tr>
+<tr><td>Carga de estrés o de actividades académicas</td><td><span class="p media">Media</span></td><td><span class="p media">Medio</span></td><td>Priorizar tareas por semana y reservar tiempo de descanso.</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section>
+<h2>Habilidades que pongo en práctica</h2>
+<p>Programación en Python y JavaScript, uso de FastAPI y Astro, comunicación asertiva, toma de decisiones, gestión de conflictos, control del estrés, trabajo en equipo, liderazgo y disciplina.</p>
+</section>
+
+<section>
+<h2>Reflexión</h2>
+<p class="q">¿Qué ajustaría si ocurre un imprevisto?</p>
+<p>Si ocurre un imprevisto, primero mantendría la calma, porque controlar el estrés me ayuda a pensar con claridad. Después revisaría el cronograma para ver qué tareas dependen de lo que se retrasó y cuáles puedo adelantar. Hablaría con la investigadora y con mi equipo, con comunicación asertiva, para explicar la situación y decidir juntas qué prioridad ajustar, y dejaría el acuerdo por escrito. Por ejemplo, si los datos no fueran suficientes, buscaría otra fuente o reduciría el alcance del modelo, en lugar de entregar resultados que no pueda respaldar. La disciplina me ayuda a retomar el plan cuanto antes.</p>
+</section>
+</main>
+</body>
+</html>
