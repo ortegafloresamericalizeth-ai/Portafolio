@@ -37,7 +37,7 @@ footer{text-align:center;color:var(--mute);font-size:.85rem;padding:50px 24px 40
 </style></head>
 <body>
 <header><strong id="hn">Mi portafolio</strong>
-<nav><a href="#inicio">Inicio</a><a href="#cv">Mi CV</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav></header>
+<nav><a href="#inicio">Inicio</a><a href="#cv">Mi CV</a><a href="#proyectos">Proyectos</a><a href="#actividades">Actividades</a><a href="#contacto">Contacto</a></nav></header>
 
 <section id="inicio" class="hero">
   <div id="avatar"></div>
@@ -57,6 +57,8 @@ footer{text-align:center;color:var(--mute);font-size:.85rem;padding:50px 24px 40
 
 <section id="proyectos"><h2>Proyectos</h2><p class="lead">Mis proyectos más recientes.</p><div class="grid" id="plist"></div></section>
 
+<section id="actividades"><h2>Actividades</h2><p class="lead">Evidencias de mi portafolio de tutoría.</p><div class="grid" id="alist"></div></section>
+
 <section id="contacto"><h2>Contacto</h2><div class="row" id="links"></div></section>
 <footer>Portafolio digital</footer>
 
@@ -68,12 +70,18 @@ const S={
     titulo:"Estudiante de nivel superior",
     resumen:"Hola! Soy estudiante del Tecnológico de Estudios Superiores de San Felipe del Progreso.",
     correo:"",
-    github:"",
+    github:"github.com/ortegafloresamericalizeth-ai",
     linkedin:"",
     foto:"foto.jpg"
   },
   proj:[
     {nombre:"Modelo de IA de mantenimiento preventivo para plantas de sector transporte",tipo:"Software",estado:"Finalizado",contexto:"Programación, Ingeniería, Electrónica",fecha:"Junio-Julio 2026",problema:"Mantenimiento preventivo y correctivo",tecnologias:"GitBash",enlace:""}
+  ],
+  act:[
+    {nombre:"Manejo emocional",eje:"Desarrollo personal",descripcion:"Bitácora de tres situaciones académicas: detonante, respuesta y estrategia de regulación.",enlace:"manejo_emocional.html"},
+    {nombre:"Proyecto de vida",eje:"Desarrollo personal",descripcion:"Línea de tiempo interactiva con mis metas a 1, 3 y 5 años y mis valores.",enlace:"proyecto_de_vida.html"},
+    {nombre:"Vocación científica",eje:"Aprendizaje y proyectos",descripcion:"Ficha de miniinvestigación sobre la inteligencia artificial en el cuidado de la salud.",enlace:"vocacion_cientifica.html"},
+    {nombre:"Administración por proyectos",eje:"Aprendizaje y proyectos",descripcion:"Cronograma Gantt, hitos y matriz de riesgos del proyecto de IA de mantenimiento preventivo.",enlace:"administracion_por_proyectos.html"}
   ]
 };
 /* ========================================================== */
@@ -114,6 +122,16 @@ function tarjeta(p){
   return h+'</article>';
 }
 $("#plist").innerHTML=S.proj.length?S.proj.map(tarjeta).join(""):'<div class="empty">Aún no hay proyectos.</div>';
+
+/* Actividades */
+function tarjetaAct(a){
+  let h='<article class="card"><h3>'+esc(a.nombre)+'</h3>';
+  h+='<div><span class="chip">'+esc(a.eje)+'</span></div>';
+  if(a.descripcion)h+='<p>'+esc(a.descripcion)+'</p>';
+  if(a.enlace)h+='<a href="'+esc(a.enlace)+'" target="_blank" rel="noopener">Ver actividad</a>';
+  return h+'</article>';
+}
+$("#alist").innerHTML=S.act.length?S.act.map(tarjetaAct).join(""):'<div class="empty">Aún no hay actividades.</div>';
 
 /* CV: se muestra automáticamente si existe cv.pdf en el repositorio */
 fetch("cv.pdf",{method:"HEAD"}).then(function(r){
