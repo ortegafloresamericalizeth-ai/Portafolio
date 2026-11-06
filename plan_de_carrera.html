@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan de carrera · Ruta y mapa de brechas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f3fc;--card:#ffffff;--ink:#3b3552;--muted:#756e8c;--accent:#6d5bb5;--line:#e6dcf3;--head:#f1eafa;--c0:#d9cdf5;--c1:#f7b6c8;--c2:#fbd9a0;--c3:#a9d4f5;--c4:#b8e6cf}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#231f33;--card:#2d2842;--ink:#efeaf8;--muted:#b3abc9;--accent:#c4b5f5;--line:#433b5e;--head:#382f52;--c0:#6a5a9c;--c1:#e48fa8;--c2:#e4b86d;--c3:#7fb4e0;--c4:#6fc29b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Lexend",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:300;line-height:1.6;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+main{max-width:56rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;color:var(--accent);font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.15;margin:0 0 .75rem}
+.meta{color:var(--muted);font-size:.95rem;margin:0 0 2rem}
+.meta b{font-weight:600;color:var(--ink)}
+section{background:var(--card);border-radius:14px;border-top:8px solid var(--c1);padding:1.4rem 1.5rem;margin:0 0 1.5rem;box-shadow:0 2px 14px rgba(160,140,200,.15)}
+section:nth-of-type(2){border-top-color:var(--c2)}section:nth-of-type(3){border-top-color:var(--c4)}section:nth-of-type(4){border-top-color:var(--c3)}section:nth-of-type(5){border-top-color:var(--c0)}
+h2{font-weight:600;font-size:1.2rem;margin:0 0 .6rem}
+h3{font-weight:600;font-size:1.02rem;margin:0 0 .2rem}
+p,li{max-width:40rem}
+p{margin:0 0 .75rem}
+ul{margin:0;padding-left:1.25rem}
+li{margin-bottom:.35rem}
+a{color:var(--accent);font-weight:400;overflow-wrap:anywhere}
+.perfiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin-bottom:1rem}
+.perfil{border-radius:12px;padding:1rem 1.1rem;color:#3b3552}
+.perfil.a{background:#fde0e6}.perfil.b{background:#dcecfa}
+@media (prefers-color-scheme:dark){.perfil.a{background:#5a2f40;color:#fbd6e0}.perfil.b{background:#27425a;color:#d8ecfa}}
+.perfil p{margin:0;font-size:.92rem}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:38rem}
+th{background:var(--head);text-align:left;font-weight:600;padding:.5rem .6rem}
+td{padding:.5rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.p{display:inline-block;border-radius:999px;padding:.05rem .7rem;font-size:.82rem;color:#3b3552;white-space:nowrap}
+.tengo{background:var(--c4)}.parcial{background:var(--c2)}.falta{background:var(--c1)}
+.ruta{list-style:none;padding:0;margin:0;position:relative}
+.ruta li{position:relative;padding:0 0 1.1rem 2.6rem;margin:0;max-width:none}
+.ruta li::before{content:"";position:absolute;left:.85rem;top:1.5rem;bottom:0;width:3px;background:var(--line)}
+.ruta li:last-child::before{display:none}
+.ruta .n{position:absolute;left:0;top:0;width:1.9rem;height:1.9rem;border-radius:50%;display:grid;place-items:center;font-size:.85rem;font-weight:600;color:#3b3552}
+.ruta li:nth-child(1) .n{background:var(--c1)}.ruta li:nth-child(2) .n{background:var(--c2)}.ruta li:nth-child(3) .n{background:var(--c4)}.ruta li:nth-child(4) .n{background:var(--c3)}.ruta li:nth-child(5) .n{background:var(--c0)}.ruta li:nth-child(6) .n{background:var(--c1)}
+.ruta p{margin:0;font-size:.95rem}
+.q{color:var(--accent);font-weight:400}
+</style>
+</head>
+<body>
+<main>
+<h1>Mi plan de carrera</h1>
+<p class="meta"><b>Actividad:</b> Plan de carrera · <b>Contexto:</b> Tutoría, 5.º semestre de Ingeniería Informática · <b>Evidencia:</b> ruta de carrera con mapa de brechas de habilidades</p>
+
+<section>
+<h2>Los dos perfiles que me interesan</h2>
+<div class="perfiles">
+<div class="perfil a"><h3>1. Desarrolladora de software y web</h3><p>Diseña y programa aplicaciones, servicios y sitios, con APIs, bases de datos y herramientas para trabajar en equipo.</p></div>
+<div class="perfil b"><h3>2. Ingeniera de datos e inteligencia artificial</h3><p>Prepara datos, construye y valida modelos de aprendizaje automático y los lleva a un uso real.</p></div>
+</div>
+<h3>Fuentes de consulta</h3>
+<ul>
+<li>O*NET OnLine, perfil 15-1252.00, Software Developers (Departamento del Trabajo de EE. UU.): <a href="https://www.onetonline.org/link/tt/15-1252.00/43232408" target="_blank" rel="noopener">tecnologías de desarrollo web</a> y <a href="https://www.onetonline.org/link/hot_tech/15-1252.00" target="_blank" rel="noopener">tecnologías más pedidas</a>.</li>
+<li>O*NET OnLine, perfil 15-2051.00, Data Scientists: <a href="https://onetonline.org/link/details/15-2051.00?id=57" target="_blank" rel="noopener">tecnologías y herramientas</a>.</li>
+<li>Departamento del Trabajo de EE. UU., plan de aprendizaje para científicos de datos: <a href="https://www.dol.gov/sites/dolgov/files/ETA/apprenticeship/pdfs/Bulletin_2019-23_New_Occ_Data_Scientist.doc" target="_blank" rel="noopener">competencias de Python, estadística, modelos y despliegue</a>.</li>
+</ul>
+<p style="margin-top:.75rem;font-size:.9rem;color:var(--muted)">Nota: estas fuentes describen el mercado de Estados Unidos, así que las tecnologías pueden variar un poco en México.</p>
+</section>
+
+<section>
+<h2>Mapa de brechas: lo que piden y lo que ya tengo</h2>
+<div class="scroll">
+<table>
+<thead><tr><th>Competencia</th><th>Perfil</th><th>Mi nivel hoy</th><th>Cómo lo sé</th></tr></thead>
+<tbody>
+<tr><td>JavaScript y desarrollo web</td><td>Software y web</td><td><span class="p tengo">Lo tengo</span></td><td>Frontend con Astro y JavaScript.</td></tr>
+<tr><td>APIs REST y backend</td><td>Software y web</td><td><span class="p tengo">Lo tengo</span></td><td>APIs con FastAPI conectadas a Astro.</td></tr>
+<tr><td>Bases de datos SQL (MySQL)</td><td>Ambos</td><td><span class="p tengo">Lo tengo</span></td><td>Proyectos con MySQL en mis prácticas.</td></tr>
+<tr><td>Python</td><td>Ambos</td><td><span class="p tengo">Lo tengo</span></td><td>Programación en Python y apps de escritorio.</td></tr>
+<tr><td>Git y GitHub</td><td>Software y web</td><td><span class="p parcial">En proceso</span></td><td>Uso GitHub, me falta trabajar con ramas y solicitudes de cambio.</td></tr>
+<tr><td>TypeScript y un framework como React</td><td>Software y web</td><td><span class="p parcial">En proceso</span></td><td>Conozco JavaScript y Astro; me falta profundizar.</td></tr>
+<tr><td>Docker y nube (por ejemplo AWS)</td><td>Software y web</td><td><span class="p falta">Me falta</span></td><td>Todavía no los he usado.</td></tr>
+<tr><td>Manejo de datos con pandas y NumPy</td><td>Datos e IA</td><td><span class="p falta">Me falta</span></td><td>Debo practicarlo en proyectos.</td></tr>
+<tr><td>Estadística y álgebra lineal</td><td>Datos e IA</td><td><span class="p falta">Me falta</span></td><td>Base necesaria para entender los modelos.</td></tr>
+<tr><td>Aprendizaje automático (scikit-learn) y validación de modelos</td><td>Datos e IA</td><td><span class="p parcial">En proceso</span></td><td>Participé en un proyecto de IA; me falta practicar el entrenamiento y la validación por mi cuenta.</td></tr>
+<tr><td>Poner un modelo en una API</td><td>Datos e IA</td><td><span class="p parcial">En proceso</span></td><td>Tengo la base con FastAPI.</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section>
+<h2>Plan de formación de seis meses</h2>
+<ol class="ruta">
+<li><span class="n">1</span><h3>Mes 1: datos con Python</h3><p>Aprender pandas y NumPy y repasar estadística descriptiva. Consolidar Git con ramas y solicitudes de cambio. <b>Resultado:</b> un análisis de datos publicado en GitHub.</p></li>
+<li><span class="n">2</span><h3>Mes 2: SQL y visualización</h3><p>Consultas SQL más avanzadas con MySQL, gráficas con matplotlib e inicio con Docker. <b>Resultado:</b> un informe con gráficas y una base de datos empaquetada.</p></li>
+<li><span class="n">3</span><h3>Mes 3: primer modelo</h3><p>Regresión y clasificación con scikit-learn y validación de modelos con un conjunto de datos público. <b>Resultado:</b> un modelo entrenado y evaluado con sus métricas.</p></li>
+<li><span class="n">4</span><h3>Mes 4: del modelo a la aplicación</h3><p>Publicar el modelo con una API en FastAPI y mostrarlo en una interfaz con Astro, ambos en Docker. <b>Resultado:</b> un prototipo funcional.</p></li>
+<li><span class="n">5</span><h3>Mes 5: refuerzo de desarrollo</h3><p>TypeScript y un framework de JavaScript, y bases de álgebra lineal. Introducción a un servicio en la nube. <b>Resultado:</b> mejoras al prototipo y despliegue de prueba.</p></li>
+<li><span class="n">6</span><h3>Mes 6: proyecto integrador</h3><p>Terminar y documentar el proyecto en GitHub, actualizar mi CV y mi portafolio y practicar preguntas de entrevista. <b>Resultado:</b> proyecto publicado y listo para postularme a prácticas profesionales.</p></li>
+</ol>
+</section>
+
+<section>
+<h2>Reflexión</h2>
+<p class="q">¿Qué competencia necesito priorizar y por qué?</p>
+<p>La competencia que debo priorizar es el manejo de datos con Python y SQL, junto con los fundamentos de aprendizaje automático. Aparece en los dos perfiles que investigué y ya tengo una base: programo en Python y trabajo con bases de datos MySQL. Fortalecerla me permite crecer hacia ingeniería de datos o inteligencia artificial sin dejar el desarrollo de software, porque puedo llevar un modelo a una API con FastAPI. También conecta con mi interés en una inteligencia artificial confiable, que exige validar bien los modelos con datos de calidad. Después me enfocaré en Docker y en un framework de JavaScript, que me faltan para el perfil de desarrollo.</p>
+</section>
+</main>
+</body>
+</html>
